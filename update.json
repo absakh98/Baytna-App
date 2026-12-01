@@ -4,11 +4,11 @@
   "minimum_supported_version_code": 180,
   "update_type": "patch",
   "from_version": "55.0.5",
-  "sha256": "4df63def1a98cf881de53047d73096adfbc79b32835bf8a56638a2ab3fd5a12f",
+  "sha256": "5d126ecf5eb59454affcf5c360012bd39db61fd65029fca5317776d16847ec2c",
   "patch_url": "https://github.com/absakh98/Baytna-App/releases/download/55.0.6/patch_55.0.5_to_55.0.6.patch",
-  "patch_size": 11121725,
+  "patch_size": 11128456,
   "apk_url": "https://github.com/absakh98/Baytna-App/releases/download/55.0.6/Baytna55.0.6.apk",
-  "apk_size": 340784202,
+  "apk_size": 340800586,
   "force_update": true,
   "release_notes": "تحسينات جديدة واضافات جديدة وتحسين تجربة المستخدم"
 }
