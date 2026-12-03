@@ -5,7 +5,7 @@
   "update_type": "patch",
   "from_version": "55.0.9",
   "sha256": "88100cf49466f7d192908fe22cf3828804bc4653d884f9952a076416949dd9c9",
-  "patch_url": "https://github.com/absakh98/Baytna-App/releases/download/55.1.0/patch_55.0.9_to_55.1.0.patch",
+  "patch_url": "",
   "patch_size": 11192835,
   "apk_url": "https://github.com/absakh98/Baytna-App/releases/download/55.1.0/Baytna55.1.0.apk",
   "apk_size": 340866122,
