@@ -7,8 +7,8 @@
   "sha256": "",
   "patch_url": "",
   "patch_size": ,
-  "apk_url": "",
-  "apk_size": 340866122,
+  "apk_url": "https://github.com/absakh98/Baytna-App/releases/download/55.1.0/Baytna55.1.0.apk",
+  "apk_size": 340849738,
   "force_update": true,
   "release_notes": "تحسينات جديدة واضافات جديدة وتحسين تجربة المستخدم"
 }
